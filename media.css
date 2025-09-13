@@ -1,0 +1,2066 @@
+/* @media only screen and (max-width: 575px) {
+.bannerimg {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+.bannerimg img {
+    width: 100%;
+    max-width: 575px;
+    height: auto;
+}
+.imgheader {
+    width: 120px;
+    height: auto;
+    left: 20px;
+    padding: 10px;
+}
+.imgheader h1 {
+    font-size: 15px;
+    line-height: 18px;
+}
+
+.btn-groups {
+    width: 100px;
+    height: 40px;
+    padding: 5px 12px;
+    margin-top: 4px;
+    font-size: 12px;
+    border-radius: 40px;
+}
+
+
+@media (min-width: 1400px) {
+    .container, .container-sm, .container-md, .container-lg, .container-xl, .container-xxl {
+    max-width: 1170px;
+    }
+}
+
+.dotbar {
+    width: 100%;
+    height: auto;
+    bottom: 6px;
+}
+.dotbar .dot1 {
+    width: 8px;
+    height: 8px;
+}
+
+
+.town {
+    padding: 13px 12px;
+}
+.p1 {
+    padding: 0 5px 0 0;
+}
+.townhead {
+    padding: 0 5px 0 0;
+    font-size: 18px;
+}
+.contents {
+    border-bottom: 1px solid #333;
+    border-right: none;
+}
+.col-12:last-child .contents {
+    border-bottom: none;
+}
+
+
+.fuckingimg {
+    height: auto;
+}
+
+
+.fuckhead {
+    padding: 14px 10px;
+}
+.fuckheading img {
+    width: 115px;
+    height: auto;
+}
+.fuckheading {
+    font-size: 20px;
+    line-height: 30px;
+}
+
+.head3 {
+    margin-top: 20px;
+    font-size: 15px;
+    font-weight: bold;
+}
+.p3 {
+    font-weight: bold;
+    font-size: 12px;
+}
+
+
+.icon-box {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 20px;
+    color: #333;
+}
+.mainbox h4 {
+    font-size: 10px;
+}
+.mainbox {
+    gap: 8px;
+}
+
+
+.mainslider {
+    height: auto;
+    background-color: #f7c5cb;
+    padding: 15px 0;
+    gap: 0;
+    margin-bottom: 0;
+}
+.slider1 {
+    margin-bottom: 5px;
+    padding: 10px;
+    height: auto;
+}
+.slidehead img {
+    width: 60px;
+}
+.slidehead h3 {
+    font-size: 16px;
+    font-weight: 500;
+}
+.para {
+    padding: 5px 15px;
+}
+.para1 {
+    font-size: 14px;
+    margin-bottom: 2px;
+
+}
+.leftname {
+    padding: 0 0 5px 0;
+}
+.leftname h4 {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+
+
+.pillcontainer {
+    padding: 12px;
+}
+.boxpill {
+    width: 100%;
+    height: auto;
+    margin-top: 0;
+    display: flex;
+    justify-content: center;
+}
+.boxpill img {
+    height: 150px;
+    width: 150px;
+}
+
+.gummy {
+    margin-left: 0;
+}
+.gummyhead h3 {
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    font-weight: 700;
+}
+.starp img {
+    width: 70px;
+}
+.starp p {
+    font-size: 15px;
+}
+.gummyhead p {
+    font-size: 14px;
+}
+.gethead {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.gethead::before, .gethead::after {
+    width: 55px;
+}
+
+.gethead::before {
+    right: 0;
+    margin-right: 4px;
+}
+
+.gethead::after {
+    left: 0;
+    margin-left: 4px;
+}
+
+
+
+
+.formbox {
+    width: 100%;
+    height: auto;
+    padding: 15px 10px;
+    border-radius: 6px;
+    background: linear-gradient(to right, #FAF7F7, #f1cbcb);
+    margin-top: 20px;
+}
+
+.formbox p {
+    font-size: 14px;
+    line-height: 23px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+form {
+    height: auto;
+}
+
+.fruit {
+    font-size: 14px;
+    line-height: 23px;
+    padding: 0 10px;
+    margin-top: 7px;
+    padding-bottom: 10px;
+}
+.radiobtn {
+    width: 15px;
+    height: 15px;
+    margin-right: 6px;
+}
+
+.purchasebox {
+    font-size: 14px;
+    line-height: 23px;
+    padding: 0 10px;
+    margin-top: 7px;
+    position: relative;
+}
+.purchasebox label {
+    font-size: 14px;
+    font-style: bold;
+    font-weight: 600;
+}
+.scd {
+    margin-top: 8px;
+}
+.smallp {
+    margin-top: 5px;
+}
+.cart {
+    position: absolute;
+    right: 12px;
+    letter-spacing: 1px;
+    margin-top: 5px;
+}
+.cart h2 {
+    font-size: 10px;
+    line-height: 16px;
+    font-weight: bold;
+}
+.cart p {
+    font-size: 8px;
+    line-height: 12px;
+    font-style: light;
+    font-weight: 300;
+}
+.smallp p {
+    font-size: 12px;
+    line-height: 14px;
+    padding: 4px 5px 0 30px;
+}
+.smallp .add {
+    color: #e57391;
+}
+
+.oneTime {
+    font-size: 14px;
+    line-height: 23px;
+    padding: 0 10px;
+    margin-top: 7px;
+}
+.smallp2 p {
+    font-size: 12px;
+    line-height: 14px;
+    border-bottom: 1px solid #333;
+    margin-top: 6px;
+    padding: 4px 5px 10px 30px;
+}
+
+.thirdboxs {
+    gap: 5px;
+    position: absolute;
+    right: 0;
+}
+.thirdboxs .box1, .box2, .box3 {
+    width: 30px;
+    height: auto;
+    border: 1px solid #333;
+    border-radius: 18px;
+    background-color: #FAF7F7;
+    font-size: 12px;
+}
+.thirdboxs .box1 , .box2 {
+    background-color: #eca8d5;
+}
+.thirdcontain {
+    letter-spacing: 1px;
+    margin-top: 13px;
+    height: auto;
+}
+
+
+.lastcart {
+    margin-bottom: 10px;
+}
+.product img {
+    width: 60px;
+    height: auto;
+    border-radius: 8px;
+}
+.urohead h3 {
+    font-size: 15px;
+    margin: 0 0 5px 0;
+}
+.price {
+    font-size: 13px;
+}
+.price .mrp {
+    text-decoration: line-through;
+    color: gray;
+}
+.price .discount {
+    font-weight: bold;
+    color: #e57391;
+}
+.learn {
+    display: inline-block;
+    font-size: 14px;
+    margin-top: 8px;
+    font-weight: 500;
+    text-decoration: none;
+    color: #e57391;
+}
+.learn i {
+    font-size: 12px;
+}
+.learn:hover {
+    text-decoration: underline;
+}
+
+
+.buttoncart button {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 25px;
+}
+.addcart {
+    width: 200px;
+    padding: 10px 20px;
+}
+
+
+
+.bundle img {
+    width: 100%;
+    object-fit: cover;
+    height: auto;
+}
+
+.imagecart {
+    top: 12px;
+    left: 20px;
+}
+.bhead {
+    font-size: 10px;
+    line-height: 16px;
+    font-weight: 700;
+}
+.bhead span {
+    font-size: 12px;
+    line-height: 14px;
+    color: #FF5764;
+}
+.imagecart p {
+    font-size: 8px;
+    line-height: 12px;
+    margin: 0;
+}
+.addbtn {
+    padding: 4px 8px;
+    border: 1px solid #333;
+    font-size: 12px;
+    font-weight: 600;
+    width: 125px;
+    height: auto;
+    line-height: 15px;
+    border-radius: 20px;
+    margin-top: 5px;
+}
+
+
+.fulllove {
+    height: auto;
+    padding: 12px 0;
+}
+
+.aacIcon {
+    margin: 12px 6PX;
+    display: flex;
+    flex-direction: column;
+}
+.icon-1 {
+    width: 100%;
+    height: auto;
+    margin: 5px 5px;
+}
+.icon-1 h3 {
+    font-size: 15px;
+    line-height: 25px;
+    font-weight: 700;
+}
+.icon-1 i {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    background-color: antiquewhite;
+    margin-right: 10px;
+}
+
+
+.motoimg {
+    position: relative;
+}
+
+
+.names {
+    position: absolute;
+    top: 8px;
+    left: 10px;
+}
+.twohead {
+    font-size: 16px;
+    line-height: 20px;
+    font-weight: 800;
+    margin-bottom: 0;
+}
+br {
+    margin: 0;
+    padding: 0;
+    gap: 0;
+}
+.twohead span {
+    font-size: 12px;
+    line-height: 15px;
+    margin-top: 4px;
+}
+.names p {
+    font-size: 10px;
+    line-height: 14px;
+    font-weight: 400;
+}
+.shopbtn {
+    width: 120px;
+    padding: 4px 8px;
+    font-size: 11px;
+    font-weight: 600;
+    background-color: #eca8d5;
+    border-radius: 25px;
+    margin-top: 6px;
+    transition: all 0.5 ease;
+    border: none;
+}
+
+.nextprev {
+    display: none;
+}
+
+
+.fourBox {
+    width: 100%;
+    height: auto;
+    background-color: #ebdfdf;
+    padding: 15px;
+}
+.fourhead {
+    font-size: 20px;
+    line-height: 30px;
+    text-align: center;
+    font-weight: 700;
+    margin-top: 12px;
+}
+
+.fouritem img {
+    width: 130px;
+    height: auto;
+}
+.fouritem {
+    padding: 8px 0;
+}
+.fouritem h5 {
+    font-size: 15px;
+    line-height: 18px;
+    font-weight: 600;
+    text-align: center;
+}
+.fouritem p {
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 20px;
+    margin-bottom: 6px;
+}
+.fourbtn {
+    width: 140px;
+    font-size: 14px;
+    padding: 6px;
+    border-radius: 25px;
+    text-align: center;
+    background-color: #eca8d5;
+    border: none;
+    margin-top: 6px;
+    font-weight: 700;
+    transition: all 0.5s ease;
+}
+.fourbtn:hover {
+    background: linear-gradient(to right, #ee8080, #d8f38e);
+    scale: 1.02;
+}
+
+
+
+.touchBox {
+    width: 100%;
+    height: 200px;
+}
+.leftside {
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+.leftside h3 {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 40px;
+}
+.leftside p {
+    font-size: 15px;
+    line-height: 20px;
+}
+
+.rightside {
+    height: auto;
+}
+.rightside input {
+    padding: 5px;
+    width: 100%;
+    height: 40px;
+}
+.searchBtn {
+    padding: 5px;
+    width: auto;
+    height: 40px;
+}
+
+
+
+.vitaminBox {
+    width: 100%;
+    min-height: 250px;
+}
+.daily {
+    text-align: start;
+    padding: 20px 10px;
+}
+.daily h2 {
+    font-size: 25px;
+    line-height: 35px;
+    font-weight: 700;
+}
+.resizeContainer:first-of-type p {
+    font-size: 16px;
+    line-height: 20px;
+}
+.cycle {
+    width: 150px;
+    height: auto;
+    padding: 0;
+    background-color: #FAF7F7;
+    border-radius: 8px;
+    box-shadow: 5px 5px 5px #aaa;
+    margin: 10px 10px;
+}
+.cycle img {
+    width: 100%;
+    height: 72px;
+}
+.cycle h2 {
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 600;
+    margin: 6px;
+}
+.cycle a {
+    font-size: 10px;
+    line-height: 14px;
+    margin: 8px;
+    margin-bottom: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    color: #333;
+}
+.lastBtn {
+    margin: 25px 0;
+    display: flex;
+    justify-content: center;
+}
+.cycleBtn {
+    width: 230px;
+    padding: 10px 14px;
+}
+
+
+
+
+.footcontainer {
+    padding: 30px 20px;
+    min-height: auto;
+}
+
+.foothead {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+
+.mainuLink {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.mainuLink a {
+    font-size: 14px;
+    line-height: 22px;
+}
+
+.lastPill {
+    width: 100px;
+    height: auto;
+    position: absolute;
+    top: -35px;
+    right: 0;
+}
+
+.socialIcon {
+    margin-top: 10px;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.footeritems {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 20px;
+    gap: 20px;
+}
+
+.copyrite {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.copyrite h4 {
+    font-size: 18px;
+}
+
+.copyrite p {
+    font-size: 12px;
+    line-height: 18px;
+}
+
+.termBox {
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.logos {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.upiLogo {
+    width: 50px;
+    height: 40px;
+    margin: 5px;
+}
+
+} */
+
+
+
+
+/* @media only screen and (min-width: 576px) and (max-width: 767px) {
+.bannerimg {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+.imgheader {
+    width: 210px;
+    height: auto;
+    left: 50px;
+    padding: 12px;
+    gap: 10px;
+    color: #ffffff;
+}
+.imgheader h1 {
+    font-size: 23px;
+    line-height: 30px;
+}
+
+.btn-groups {
+    width: 135px;
+    height: auto;
+    padding: 10px 20px;
+    margin-top: 5px;
+    font-size: 15px;
+    line-height: 20px;
+    border-radius: 50px;
+    color: #F17591;
+    background-color: #ffffff;
+}
+
+
+@media (min-width: 1400px) {
+    .container, .container-sm, .container-md, .container-lg, .container-xl, .container-xxl {
+    max-width: 1170px;
+    }
+}
+
+.dotbar {
+    width: 100%;
+    height: auto;
+    bottom: 6px;
+}
+.dotbar .dot1 {
+    width: 8px;
+    height: 8px;
+}
+
+
+.town {
+    padding: 13px 12px;
+}
+.p1 {
+    padding: 0 5px 0 0;
+}
+.townhead {
+    padding: 0 5px 0 0;
+    font-size: 18px;
+}
+.contents {
+    border-bottom: 1px solid #333;
+    border-right: none;
+    margin: 6px;
+}
+
+
+
+.fuckingimg {
+    height: auto;
+}
+
+
+.fuckhead {
+    padding: 20px 10px 0 10px;
+}
+.fuckheading img {
+    width: 80px;
+    height: auto;
+}
+.fuckheading .suck {
+    display: flex;
+    flex-direction: column;
+    font-size: 16px;
+    margin: 5px 0 10px 0;
+}
+
+.fuckheading {
+    font-size: 16px;
+    line-height: 16px;
+}
+
+.head3 {
+    margin-top: 12px;
+    font-size: 12px;
+    font-weight: bold;
+}
+.p3 {
+    font-weight: bold;
+    font-size: 10px;
+    margin-bottom: 0;
+}
+
+
+.icon-box {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    font-size: 17px;
+    color: #333;
+}
+.mainbox h4 {
+    font-size: 11px;
+    font-weight: 500;
+}
+.mainbox {
+    gap: 8px;
+    width: 100%;
+}
+
+
+.mainslider .row > .col-lg-4:last-child {
+    display: block;
+}
+
+
+.mainslider {
+    height: auto;
+    background-color: #f7c5cb;
+    padding: 15px 0;
+    gap: 0;
+    margin-bottom: 0;
+}
+.slider1 {
+    margin-bottom: 5px;
+    padding: 10px;
+    height: auto;
+}
+.slidehead img {
+    width: 70px;
+}
+.slidehead h3 {
+    font-size: 20px;
+    font-weight: 500;
+}
+.para {
+    padding: 5px 15px;
+    margin: 10px 0 8px 0;
+}
+.para1 {
+    font-size: 15px;
+
+}
+.leftname {
+    padding: 0 0 5px 0;
+    margin-top: 8px;
+}
+.leftname h4 {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+
+
+.pillcontainer {
+    padding: 12px;
+}
+.boxpill {
+    width: 100%;
+    height: auto;
+    margin-top: 0;
+    display: flex;
+    justify-content: center;
+}
+.boxpill img {
+    height: 165px;
+    width: 165px;
+}
+
+.gummy {
+    margin-left: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.gummyhead h2 {
+    font-size: 25px;
+    align-items: flex-start;
+    font-weight: 700;
+}
+.starp img {
+    width: 74px;
+}
+.starp p {
+    font-size: 16px;
+}
+.gummyhead p {
+    font-size: 16px;
+}
+.gethead {
+    margin-top: 20px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.gethead::before, .gethead::after {
+    width: 65px;
+}
+
+.gethead::before {
+    right: -15px;
+    margin-right: 4px;
+}
+
+.gethead::after {
+    left: -15px;
+    margin-left: 4px;
+}
+
+
+
+
+.formbox {
+    width: 82%;
+    height: auto;
+    padding: 15px 10px;
+    border-radius: 6px;
+    background: linear-gradient(to right, #FAF7F7, #f1cbcb);
+    margin-top: 20px;
+}
+
+.formbox p {
+    font-size: 16px;
+    line-height: 23px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+form {
+    height: auto;
+}
+
+.fruit {
+    font-size: 16px;
+    line-height: 23px;
+    padding: 0 10px;
+    margin-top: 7px;
+    padding-bottom: 10px;
+}
+.radiobtn {
+    width: 18px;
+    height: 18px;
+    margin-right: 6px;
+}
+
+.purchasebox {
+    font-size: 16px;
+    line-height: 23px;
+    padding: 0 10px;
+    margin-top: 7px;
+    position: relative;
+}
+.purchasebox label {
+    font-size: 16px;
+    font-style: bold;
+    font-weight: 600;
+}
+.scd {
+    margin-top: 8px;
+}
+.smallp {
+    margin-top: 5px;
+}
+.cart {
+    position: absolute;
+    right: 12px;
+    letter-spacing: 1px;
+    margin-top: 5px;
+}
+.cart h2 {
+    font-size: 14px;
+    line-height: 16px;
+    font-weight: bold;
+}
+.cart p {
+    font-size: 10px;
+    line-height: 13px;
+    font-style: light;
+    font-weight: 300;
+}
+.smallp p {
+    font-size: 13px;
+    line-height: 15px;
+    padding: 4px 5px 0 30px;
+}
+.smallp .add {
+    color: #e57391;
+}
+
+.oneTime {
+    font-size: 16px;
+    line-height: 23px;
+    padding: 0 10px;
+    margin-top: 7px;
+}
+.smallp2 p {
+    font-size: 13px;
+    line-height: 15px;
+    border-bottom: 1px solid #333;
+    margin-top: 6px;
+    padding: 4px 5px 10px 30px;
+}
+
+.thirdboxs {
+    gap: 5px;
+    position: absolute;
+    right: 0;
+}
+.thirdboxs .box1, .box2, .box3 {
+    width: 40px;
+    height: auto;
+    border: 1px solid #333;
+    border-radius: 18px;
+    background-color: #FAF7F7;
+    font-size: 14px;
+}
+.thirdboxs .box1 , .box2 {
+    background-color: #eca8d5;
+}
+.thirdcontain {
+    letter-spacing: 1px;
+    margin-top: 13px;
+    height: auto;
+}
+
+
+.lastcart {
+    margin-bottom: 10px;
+}
+.product img {
+    width: 70px;
+    height: auto;
+    border-radius: 8px;
+}
+.urohead h3 {
+    font-size: 20px;
+    margin: 0 0 5px 0;
+}
+.price {
+    font-size: 16px;
+}
+.price .mrp {
+    text-decoration: line-through;
+    color: gray;
+}
+.price .discount {
+    font-weight: bold;
+    color: #e57391;
+}
+.learn {
+    display: inline-block;
+    font-size: 16px;
+    margin-top: 8px;
+    font-weight: 500;
+    text-decoration: none;
+    color: #e57391;
+}
+.learn i {
+    font-size: 16px;
+}
+.learn:hover {
+    text-decoration: underline;
+}
+
+
+.buttoncart button {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 25px;
+}
+.addcart {
+    width: 215px;
+    padding: 10px 20px;
+}
+
+
+
+.bundle img {
+    width: 100%;
+    object-fit: cover;
+    height: auto;
+}
+
+.imagecart {
+    top: 14px;
+    left: 28px;
+}
+.bhead {
+    font-size: 10px;
+    line-height: 16px;
+    font-weight: 700;
+}
+.bhead span {
+    font-size: 22px;
+    line-height: 24px;
+    color: #FF5764;
+}
+.imagecart p {
+    font-size: 16px;
+    line-height: 20px;
+    margin: 0;
+}
+.addbtn {
+    padding: 3px 7px;
+    border: 1px solid #333;
+    font-size: 13px;
+    font-weight: 500;
+    width: 130px;
+    height: auto;
+    line-height: 16px;
+    border-radius: 20px;
+    margin-top: 12px;
+}
+
+
+.fulllove {
+    height: auto;
+    padding: 24px 0 24px 0;
+}
+
+.aacIcon {
+    margin: 12px 6PX;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.icon-1 {
+    width: 100%;
+    height: auto;
+    margin: 5px 5px;
+}
+.icon-1 h3 {
+    font-size: 16px;
+    line-height: 25px;
+    font-weight: 700;
+}
+.icon-1 i {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    background-color: antiquewhite;
+    margin-right: 10px;
+}
+
+
+.motoimg {
+    position: relative;
+}
+
+
+.names {
+    position: absolute;
+    top: 35px;
+    left: 40px;
+}
+.twohead {
+    font-size: 18px;
+    line-height: 23px;
+    font-weight: 800;
+    margin-bottom: 0;
+}
+.twohead span {
+    font-size: 15px;
+    line-height: 16px;
+    margin-top: 4px;
+}
+.names p {
+    font-size: 13px;
+    line-height: 15px;
+    font-weight: 400;
+}
+.shopbtn {
+    width: 130px;
+    padding: 4px 8px;
+    font-size: 14px;
+    font-weight: 600;
+    background-color: #eca8d5;
+    border-radius: 25px;
+    margin-top: 6px;
+    transition: all 0.5 ease;
+    border: none;
+}
+
+.nextprev {
+    display: none;
+}
+
+
+.fourBox {
+    width: 100%;
+    height: auto;
+    background-color: #ebdfdf;
+    padding: 15px;
+}
+.fourhead {
+    font-size: 25px;
+    line-height: 30px;
+    text-align: center;
+    font-weight: 700;
+    margin-top: 12px;
+    margin-bottom: 15px;
+}
+
+.fouritem img {
+    width: 160px;
+    height: auto;
+}
+.fouritem {
+    padding: 8px 0;
+}
+.fouritem h5 {
+    font-size: 22px;
+    line-height: 24px;
+    font-weight: 600;
+    text-align: center;
+}
+.fouritem p {
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 20px;
+    margin-bottom: 6px;
+}
+.fourbtn {
+    width: 150px;
+    font-size: 16px;
+    padding: 6px;
+    border-radius: 25px;
+    text-align: center;
+    background-color: #eca8d5;
+    border: none;
+    margin-top: 6px;
+    font-weight: 700;
+    transition: all 0.5s ease;
+}
+.fourbtn:hover {
+    background: linear-gradient(to right, #ee8080, #d8f38e);
+    scale: 1.02;
+}
+
+
+
+.touchBox {
+    width: 100%;
+    height: 200px;
+}
+.leftside {
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+.leftside h3 {
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 40px;
+}
+.leftside p {
+    font-size: 18px;
+    line-height: 20px;
+}
+
+.rightside {
+    height: 144px;
+    display: flex;
+    align-items: center;
+}
+.rightside input {
+    padding: 5px;
+    width: 100%;
+    height: 40px;
+}
+.searchBtn {
+    padding: 5px;
+    width: auto;
+    height: 40px;
+}
+
+
+
+.vitaminBox {
+    width: 100%;
+    min-height: 250px;
+}
+.daily {
+    text-align: start;
+    padding: 20px 10px;
+}
+.daily h2 {
+    font-size: 32px;
+    line-height: 36px;
+    font-weight: 700;
+}
+.resizeContainer:first-of-type p {
+    font-size: 18px;
+    line-height: 22px;
+}
+.cycle {
+    width: 170px;
+    height: 210px;
+    padding: 0;
+    background-color: #FAF7F7;
+    border-radius: 8px;
+    box-shadow: 5px 5px 5px #aaa;
+    margin: 10px 10px;
+}
+.cycle img {
+    width: 100%;
+    height: 110px;
+}
+.cycle h2 {
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 600;
+    margin: 6px;
+}
+.cycle a {
+    font-size: 10px;
+    line-height: 14px;
+    margin: 8px;
+    margin-bottom: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    color: #333;
+}
+.lastBtn {
+    margin: 25px 0;
+    display: flex;
+    justify-content: center;
+}
+.cycleBtn {
+    width: 230px;
+    padding: 10px 14px;
+}
+
+
+
+
+.footcontainer {
+    padding: 30px 20px;
+    min-height: auto;
+}
+
+.foothead {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+
+.mainuLink {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.mainuLink a {
+    font-size: 14px;
+    line-height: 22px;
+}
+
+.lastPill {
+    width: 100px;
+    height: auto;
+    position: absolute;
+    top: -35px;
+    right: 0;
+}
+
+.socialIcon {
+    margin-top: 10px;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.footeritems {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 20px;
+    gap: 20px;
+}
+
+.copyrite {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.copyrite h4 {
+    font-size: 18px;
+}
+
+.copyrite p {
+    font-size: 12px;
+    line-height: 18px;
+}
+
+.termBox {
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.logos {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.upiLogo {
+    width: 50px;
+    height: 40px;
+    margin: 5px;
+}
+
+} */
+
+
+
+@media only screen and (max-width: 991px) {
+
+
+.contents {
+    padding: 3vh;
+}
+
+.banner {
+    position: relative;
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    background-size: cover;
+}
+.banner-2 {
+    height: 50vh;
+    display: flex;
+    align-items: center;
+}
+.banner-3 {
+    height: 50vh;
+    display: flex;
+    align-items: center;
+}
+.days {
+    font-size: 20px;
+    line-height: 22px;
+}
+.imgheader-2 {
+    max-width: 50vw;
+    max-height: 16vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.imgheader-3 {
+    max-width: 50vw;
+    max-height: 16vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.imgheader-2 h1 {
+    font-size: 4vw;
+    line-height: 5vw;
+}
+.imgheader-3 h1 {
+    font-size: 4vw;
+    line-height: 5vw;
+}
+.try-flo {
+    padding: 11px 70px;
+    font-size: 20px;
+    line-height: 30px;
+    border-radius: 100px;
+}
+.save {
+    padding: 11px 70px;
+    font-size: 20px;
+    line-height: 30px;
+    border-radius: 100px;
+}
+.spantext {
+    font-family: "Proxima-Nova-Bold";
+    color: #ff5764;
+    font-size: 5vh;
+    line-height: 6vh;
+}
+.starimg {
+    width: 6vh;
+}
+
+.imgheader {
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    max-width: 32vw;
+    max-height: 16vh;
+}
+.imgheader h1 {
+    font-size: 5vh;
+    line-height: 6vh;
+}
+
+.btn-groups {
+    padding: 11px 70px;
+    margin-top: 5px;
+    font-size: 20px;
+    line-height: 30px;
+    border-radius: 100px;
+}
+
+.row .col-12:nth-child(2) .contents {
+    border-right: none;
+}
+
+.fuckheading {
+    font-size: 44px;
+    line-height: 45px;
+}
+.shopverse img {
+    width: 205px;
+    height: auto;
+}
+.fuckheading img {
+    transform: translate(44%, -109%)
+}
+.head3 {
+    font-size: 24px;
+    line-height: 30px;
+}
+.p3 {
+    font-size: 15px;
+    line-height: 20px;
+}
+
+
+.fuckimg img {
+        object-position: 0;
+}
+
+.fuckhead {
+    padding: 40px 20px;
+    height: 100%;
+}
+
+
+.mainbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 0;
+}
+
+.icon-box {
+    display: flex;
+    justify-content: lcenter;
+    align-items: center;
+    font-size: 36px;
+    color: #333;
+}
+.icon-box img {
+    width: 6vh;
+}
+
+.boxpill {
+    margin-top: 10px;
+    margin-left: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.boxpill img {
+    width: 45vw;
+    height: 45vh;
+}
+
+.fourpill {
+    padding: 20px;
+}
+
+.bhead p {
+    font-size: 24px;
+    line-height: 30px;
+}
+.bhead span {
+    font-size: 35px;
+    line-height: 40px;
+}
+.support {
+    margin-bottom: 0;
+    margin-top: 6px;
+    font-size: 15px;
+    line-height: 22px;
+}
+.addbtn {
+    padding: 14px 80px;
+    border-radius: 20px;
+    margin-top: 15px;
+}
+.names {
+    top: 0;
+    left: 130px;
+}
+.aacIcon {
+    margin: 12px 8PX;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+.icon-1 h3 {
+    font-size: 22px;
+    line-height: 30px;
+    font-weight: 700;
+}
+.icon-1 i {
+    width: 55px;
+    height: 55px;
+    flex-shrink: 0;
+    font-size: 25px;
+}
+.fouritem img {
+    height: 250px;
+}
+.innercontent {
+    gap: 70px;
+}
+.upiLogo {
+    width: 60px;
+    height: 60px;
+}
+
+
+.pms-sucks-banner img {
+    object-fit: cover;
+    object-position: 100% 100%;
+    min-height: 100%;
+    max-width: 100%;
+    height: auto;
+}
+.fuck {
+    max-height: 470px;
+}
+
+.option {
+    padding: 20px 26px;
+}
+.cart h2 {
+    font-size: 15px;
+    line-height: 20px;
+}
+.cart p {
+    font-size: 12px;
+    line-height: 14px;
+}
+.mainuLink {
+    padding: 10px;
+}
+.mainuLink a {
+    font-size: 18px;
+    line-height: 22px;
+}
+.foothead img {
+    width: 90px;
+}
+.copyrite h4 {
+    font-size: 22px;
+    line-height: 26px;
+}
+.copyrite p {
+    font-size: 16px;
+    line-height: 20px;
+}
+.copyrite {
+    padding-right: 6px;
+}
+.termBox p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 20px;
+    padding-bottom: 6px;
+}
+.termBox {
+    margin-top: 75px;
+}
+}
+
+
+
+@media only screen and (max-width: 767px) {
+
+
+    .imgheader {
+        max-height: 32vw;
+        max-width: 32vw;
+    }
+    .imgheader h1 {
+        font-size: 6vw;
+        line-height: 7vw;
+    }
+    .btn-groups {
+        font-size: 4vw;
+        padding: 2vw 6vw;
+    }
+    .banner {
+        padding-left: 10vw;
+    }
+    
+    .fuck {
+    max-height: unset;
+    }
+    .pms-sucks-banner img {
+    object-fit: cover;
+    object-position: 100% 100%;
+    min-height: 100%;
+    max-width: 100%;
+    height: auto;
+    }
+
+    .fuckhead {
+        padding: 50px;
+    }
+    .fuckheading {
+        font-size: 48px;
+        line-height: 50px;
+    }
+
+    .shopverse img {
+        width: 230px;
+    }
+    .head3 {
+        font-size: 26px;
+    }
+    .p3 {
+        font-size: 16px;
+    }
+    .slider1 {
+    padding: 25px 25px;
+}
+
+.pillcontainer {
+    padding: 20px 0;
+}
+.boxpill img {
+    width: 100%;
+    height: 100%;
+}
+.gummy {
+    margin-left: 0;
+}
+
+.gummyhead h3 {
+    font-size: 50px;
+}
+.gummyhead p {
+    font-size: 25px;
+}
+.formbox {
+    width: 90vw;
+}
+.gethead {
+    margin-top: 25px;
+    font-size: 32px;
+}
+.gethead::before {
+    right: 0;
+}
+.gethead::after {
+    left: 0;
+}
+.bhead p {
+    font-size: 20px;
+    line-height: 26px;
+}
+.bhead span {
+    font-size: 30px;
+    line-height: 36px;
+}
+.support {
+    font-size: 14px;
+    line-height: 20px;
+}
+.addbtn {
+    padding: 10px 60px;
+}
+.twohead {
+    font-size: 4vw;
+}
+.twohead span {
+    font-size: 3vw;
+    line-height: 3vw;
+}
+.names p {
+    font-size: 3vw;
+    line-height: 3vw;
+}
+.shopbtn {
+    padding: wvw 8vhw;
+    margin-top: 1vw;
+}
+.names {
+    left: 14vw;
+    top: -4vw;
+}
+.icon-1 i {
+    width: 50px;
+    height: 50px;
+}
+.icon-1 h3 {
+    font-size: 18px;
+    line-height: 26px;
+}
+.touchBox {
+    text-align: center;
+}
+.rightside {
+    justify-content: center;
+    height: 70px;
+}
+.resizeContainer {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.outer {
+    padding: 2px 45px;
+}
+.daily h3 {
+    font-size: 45px;
+    line-height: 46px;
+}
+.blog {
+    font-size: 21px;
+    line-height: 25px;
+}
+
+
+}
+
+
+
+
+@media only screen and (max-width: 575px) {
+
+
+.banner {
+    padding-left: 28vw;
+    height: 60vh;
+}
+.imgheader {
+    max-height: 24vw;
+    max-width: 42vw;
+}
+.imgheader h1 {
+    font-size: 8vw;
+    line-height: 8vw;
+}
+.btn-groups {
+    padding: 3vw 6vw;
+    font-size: 3vw;
+    line-height: 3vw;
+}
+.fuckhead {
+    padding: 7vw;
+}
+.fuckheading {
+    font-size: 8vw;
+    line-height: 8vw;
+}
+.shopverse img {
+    width: 38vw;
+}
+.head3 {
+    font-size: 4vw;
+}
+.p3 {
+    font-size: 3vw;
+}
+.mainbox h4 {
+    font-size: 4vw;
+}
+.icon-box img {
+    width: 10vw;
+}
+.contents {
+    border-right: none;
+    border-bottom: 1px solid #333;
+}
+.p1 {
+    font-size: 4vw;
+    line-height: 4vw;
+}
+.townhead {
+    font-size: 7vw;
+    line-height: 7vw;
+}
+.mainslider {
+    padding: 5vw 2vw;
+}
+.slider1 {
+    padding: 5vw;
+    min-height: 55vw;
+}
+.slidehead h3 {
+    font-size: 4vw;
+    line-height: 4vw;
+}
+.slidehead img {
+    max-width: 24vw;
+    max-height: 24vw;
+}
+.gummyhead h3 {
+    font-size: 8vw;
+}
+.starp img {
+    width: 20vw;
+}
+.gummyhead p {
+    font-size: 5vw;
+}
+.gethead {
+    margin-top: 5vw;
+    font-size: 5vw;
+}
+.option {
+    padding: 3vw;
+}
+.buttoncart button {
+    font-size: 5vw;
+    line-height: 6vw;
+}
+.addcart {
+    padding: 5vw 6vw;
+}
+.aacIcon {
+    margin: 12px 8PX;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 6px;
+}
+.shopbtn {
+    padding: 2vw 8vw;
+}
+.names {
+    top: -8vw;
+    left: 12vw;
+}
+.daily h3 {
+    font-size: 8vw;
+    line-height: 10vw;
+}
+.blog {
+    font-size: 4vw;
+    line-height: 5vw;
+    padding: 4vw 5vw;
+}
+.daily {
+    padding-bottom: 35px;
+}
+.foothead {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.footeritems {
+    flex-direction: column;
+    text-align: center;
+}
+.copyrite {
+    width: 100%;
+    padding-right: 0;
+}
+.copyrite h4 {
+    font-size: 20px;
+    line-height: 22px;
+}
+.copyrite p {
+    font-size: 14px;
+}
+.footcontainer {
+    padding: 10vw 8vw;
+}
+.termBox {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.termBox p {
+    font-size: 14px;
+}
+.mainuLink a {
+    font-size: 15px;
+    font-weight: 500;
+}
+.logos {
+    flex-wrap: wrap;
+}
+.upiLogo {
+    width: 10vw;
+    height: 10vw;
+}
+.innercontent {
+    gap: 16vw;
+}
+.cycle h2 {
+    font-size: 5vw;
+    line-height: 6vw;
+}
+.gummyhead {
+    text-align: center;
+}
+.gethead::after , .gethead::before {
+    width: 20vw;
+}
+.gethead::after {
+    left: 3vw;
+}
+.gethead::before {
+    right: 3vw;
+}
+.fourhead {
+    font-size: 5vw;
+    line-height: 6vw;
+}
+.fouritem h5 {
+    font-size: 6vw;
+    line-height: 6vw;
+}
+.fouritem p {
+    font-size: 4vw;
+    line-height: 8vw;
+}
+.fourbtn {
+    padding: 3vw 12vw;
+}
+.lastPill {
+    width: 30vw;
+    top: -10vw;
+    right: -5vw;
+} 
+
+}
